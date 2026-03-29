@@ -1,0 +1,24 @@
+{
+  "properties": [
+    {
+      "name": "seed.admin.email",
+      "type": "java.lang.String",
+      "description": "Admin seed email used during startup if admin user does not exist."
+    },
+    {
+      "name": "seed.admin.password",
+      "type": "java.lang.String",
+      "description": "Admin seed password used during startup if admin user does not exist."
+    },
+    {
+      "name": "seed.admin.name",
+      "type": "java.lang.String",
+      "description": "Admin seed display name used during startup if admin user does not exist."
+    },
+    {
+      "name": "app.cors.allowed-origins",
+      "type": "java.lang.String",
+      "description": "Comma-separated list of allowed frontend origins for CORS."
+    }
+  ]
+}
